@@ -19,8 +19,8 @@ public class OpenApiConfig {
                         .description("Products management - Hexagonal Architecture")
                         .version("1.0.0")
                         .contact(new Contact()
-                                .name("Matheus Ferreira")
-                                .email("mat.s.ferreira@gmail.com")
+                                .name("Parag Tayade")
+                                .email("prgtayade@yahoo.com")
                         )
                 );
     }
