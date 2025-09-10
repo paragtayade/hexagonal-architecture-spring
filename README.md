@@ -27,6 +27,19 @@ hexagonal-architecture-v2
 
 This module contains a more complex project demonstrating a full-fledged implementation of hexagonal architecture. It includes multiple layers, such as adapters, application, domain, and infrastructure, and showcases various design patterns and best practices.
 
+
+## Steps to Run the Project
+1. git clone
+2. point to jdk 22 in project and in environment variables
+3. point to maven 3.9.11 in project
+4. mvn clean install
+5. mvn spring-boot:run
+6. Open browser and hit `http://localhost:8080/swagger-ui.html`
+7. Explore the API endpoints and test the functionality using postman or swagger UI.
+8. login with default user: `admin` and password: `admin` on h2 console : http://localhost:8080/h2/
+9. After postman or swagger UI hit, you can see the data in h2 console.
+10. postman collection is available in the root folder of the project.
+
 ## References
 
 - [Hexagonal Architecture](https://alistair.cockburn.us/hexagonal-architecture/)

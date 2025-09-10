@@ -38,7 +38,7 @@ The project uses the following dependencies:
 
 To run the application locally, you need Java and Maven installed on your machine. Follow these steps:
 
-1. Clone this repository: `git clone https://github.com/math-ferreira/hexagonal-architecture.git`
+1. Clone this repository: `git clone https://github.com/paragtayade/hexagonal-architecture.git`
 2. Navigate to the project directory: `cd hexagonal-architecture`
 3. Build the project: `mvn clean install`
 4. Run the application: `mvn spring-boot:run`
